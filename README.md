@@ -46,7 +46,7 @@ A visual reference sheet designed to help network programmers—and developers i
 
 ### 🖼️ Cheat Sheet Preview — معاينة الشيت
 
-<a href="./Cheat%20sheet%20socket.jpg">
+<a href="./Cheat%20sheet%20socket%20(1).jpg">
   <img src="./Cheat%20sheet%20socket.jpg" alt="Socket Cheat Sheet" width="100%" />
 </a>
 
